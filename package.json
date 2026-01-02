@@ -31,7 +31,7 @@
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.41.0",
     "lucide-react": "^0.487.0",
-    "next": "15.2.3",
+    "next": "15.2.8",
     "next-cloudinary": "^6.16.0",
     "pg": "^8.14.1",
     "react": "^19.0.0",
